@@ -1,4 +1,4 @@
-# Mesh Cache for WADAMESH
+2# Mesh Cache for WADAMESH
 
 [![WADAMESH SDK](https://img.shields.io/badge/WADAMESH-Lua%20SDK%20v1-4f9df7)](https://wadamesh.com/sdk.html)
 [![Lua](https://img.shields.io/badge/Lua-5.4-2c2d72)](https://www.lua.org/)
@@ -96,19 +96,6 @@ wadamesh-meshcache/
 └── LICENSE           # GNU GPL v3.0
 ```
 
----
-
-## Submitting to the Official WADAMESH App Store
-
-1. Fork [`ALLFATHER-BV/wadamesh`](https://github.com/ALLFATHER-BV/wadamesh).
-2. Copy `meshcache.lua` and `meshcache.json` to `deploy/apps/meshcache/1.0/`.
-3. Add the entry to `deploy/apps/apps.json` and open a pull request:
-
-```json
-{"id":"meshcache","name":"Mesh Cache","ver":"1.0","desc":"Offline GPX/LOC geocaching with radar compass, offline map, field notes, LoRa Mesh-Cache sharing, dead drops, and foxhunt.","icon":"map"}
-```
-
----
 
 ## License
 
